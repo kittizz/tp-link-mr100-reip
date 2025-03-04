@@ -1,0 +1,19 @@
+{
+    "name": "tp-link-mr100-reip",
+    "type": "module",
+    "scripts": {
+        "start": "tsx src/index.ts",
+        "dev": "tsx watch src/index.ts",
+        "build": "tsc"
+    },
+    "dependencies": {
+        "@hono/node-server": "^1.13.8",
+        "hono": "^4.7.2",
+        "tl-api": "^1.0.0"
+    },
+    "devDependencies": {
+        "@types/node": "^20.11.17",
+        "tsx": "^4.7.1",
+        "typescript": "^5.7.3"
+    }
+}
